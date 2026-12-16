@@ -16,7 +16,13 @@ Disallow: /
 User-agent: Wayback
 Disallow: /
 
+User-agent: WaybackMachine
+Disallow: /
+
 User-agent: Wayback Machine
+Disallow: /
+
+User-agent: WaybackSavePage
 Disallow: /
 
 User-agent: Archive-It
@@ -32,6 +38,15 @@ User-agent: PageFreezer
 Disallow: /
 
 User-agent: SpecialArchiver
+Disallow: /
+
+User-agent: archive.is
+Disallow: /
+
+User-agent: archive.today
+Disallow: /
+
+User-agent: archive.ph
 Disallow: /
 
 # Automated Scrapers & CLI Archiving Tools
